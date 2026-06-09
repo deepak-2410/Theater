@@ -1,15 +1,15 @@
 
-{% if pmovies | length > 0 %}
+
 <table class="table-movies">
     <thead>
     <tr>
         <th>Movie Title</th>
         <th>Day</th>
-        <th>Day</th>
+        <th>Cartel</th>
     </tr>
     </thead>
     <tbody>
-    {% for movie in pmovies %}
+    {% for movie in movies %}
     <tr>
         <td>{{ movie.movie.title }}</td>
         <td>{{ movie.day }}</td>
@@ -18,6 +18,4 @@
     {% endfor %}
     </tbody>
 </table>
-{% else%}
-<p>THERE ARE NO PROJECTIONS COMING SOON</p>
-{% endif %}
+
